@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "provider": "extractive",
+  "ollama_model": null,
+  "ollama_digest": null,
+  "max_question_chars": 1000,
+  "max_body_bytes": 8192,
+  "max_inflight": 8,
+  "max_requests_per_minute": 60,
+  "provider_timeout_seconds": 1.5,
+  "quality_min": 0.95,
+  "group_gap_max": 0.05,
+  "latency_p95_ms_max": 2000
+}
